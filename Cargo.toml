@@ -1,6 +1,6 @@
 [package]
 name = "remote-package"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 authors = ["Max Dymond <cmeister2@gmail.com>"]
 description = "A simple crate to query remote packages for information."
